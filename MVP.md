@@ -9,5 +9,10 @@ soundWav is an app designed to help users compose music right from their browser
      <li> Will set up a hosting site on Github or Heroku </li>
   </ul>
 
-<a href="https://imgur.com/ht82F8T"><img src="https://i.imgur.com/ht82F8T.png" title="source: imgur.com" /></a>
 ### 2. Channel Rack
+<a href="https://imgur.com/ht82F8T"><img src="https://i.imgur.com/ht82F8T.png" title="source: imgur.com" /></a>
+  <ul>
+     <li> Users will be able to interact with the channel rack and add elements to the output of the song. Currently using an image from FL Studio's mixer as inspiration for this project(will update when the project has its own unique version).</li>
+     <li> The rack will have 10 different versions for each percussion element: Hats, Snare, kick and percs. 5 will be unaltered versions of the sound, the rest will be spiced variants of the initial sound. There will also be 10 preloaded samples of the genre selected.</li>
+  </ul>
+  <br>
