@@ -17,7 +17,19 @@ soundWav is an app designed to help users compose music right from their browser
      <li> Users have control of tempo ranges that make sense in the genre they chose.</li>
   </ul>
   <br>
-### 3. Background decoration
 
+### 3. Background decoration
+<br>
 
 ![II. Reflection of Truth - Amanda Darling (HD VISUALIZER)](https://i.makeagif.com/media/3-02-2017/xfC_rs.gif)
+
+  <ul>
+     <li> As users add to the song creation, the visualizer in the background will add new shapes and colors to the Rorschach</li>
+  </ul>
+  <br>
+
+### 4. Save Creations 
+  <ul>
+     <li> Users will be able to save the creations.</li>
+  </ul>
+  <br>
