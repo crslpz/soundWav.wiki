@@ -33,3 +33,12 @@ soundWav is an app designed to help users compose music right from their browser
      <li> Users will be able to save the creations.</li>
   </ul>
   <br>
+
+### 5. Tech inside
+  Here are the different technologies I plan to use for the project:
+  <ul>
+     <li> Javascript</li>
+     <li> CSS</li>
+     <li> Tone.js - this web api has alot of functionality in terms of timekeeping and sample alterations.</li>
+  </ul>
+  <br>
