@@ -10,4 +10,4 @@ soundWav is an online app that allows users to create and export songs from thei
 
 [soundWav Home](https://github.com/crslpz/soundWav/wiki) <br>
     1. [MVP list](https://github.com/crslpz/soundWav/wiki/MVP) <br>
-    2. [WireFrame](https://github.com/crslpz/Genius/wiki/Schema--Postgres-DB) <br>
+    2. [WireFrame](https://github.com/crslpz/soundWav/wiki/Wireframe) <br>
